@@ -1,0 +1,16 @@
+services:
+  navipro:
+    image: deluan/navidrome:latest
+    container_name: navipro
+    user: "1000:1000"
+    ports:
+      - "4533:4533"
+    restart: unless-stopped
+    environment:
+      ND_SCANSCHEDULE: 1h
+      ND_LOGLEVEL: info
+      ND_SESSIONTIMEOUT: 24h
+      ND_BASEURL: ""
+    volumes:
+      - "./data:/data"
+      - "/home/raheep06/pro-nas/music:/music:ro"

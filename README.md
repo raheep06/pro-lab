@@ -1,6 +1,5 @@
 **pro-lab**
-This is my IaC homelab structure running on a mere Raspberry Pi 4.
-The various homelab services are defined as code
+- This is my IaC homelab structure running on a mere Raspberry Pi 4. The various homelab services are defined as code
 
 **services to deploy (subject to change)**
 - Wireguard: VPN for remote access
